@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una carta para ti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Caveat:wght@500;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="stage">
+  <div class="env-wrap" id="envWrap">
+    <button class="env" id="env" aria-label="Abrir la carta">
+      <div class="back"></div>
+      <div class="note">para ti</div>
+      <div class="front"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 L150 112 L300 0 L300 200 L0 200Z" fill="#f2e2d1"/>
+        <path d="M0 200 L130 98 M300 200 L170 98" stroke="#d9c2ab" stroke-width="1.5"/>
+        <path d="M0 0 L150 112 L300 0 L300 200 L0 200Z" fill="none" stroke="#d9c2ab" stroke-width="1"/>
+      </svg></div>
+      <div class="flap"><svg viewBox="0 0 300 116" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 0 L300 0 L150 116Z" fill="#e4cdb6" stroke="#cdb39a" stroke-width="1"/>
+      </svg></div>
+      <svg class="seal" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 2c5 0 7 4 11 5s8-1 11 3 0 8 2 12 6 6 6 10-4 6-6 10 1 8-2 12-8 2-11 3-6 5-11 5-7-4-11-5-8 1-11-3 0-8-2-12-6-6-6-10 4-6 6-10-1-8 2-12 8-2 11-3 6-5 11-5z" fill="var(--wax)"/>
+        <circle cx="32" cy="32" r="19" fill="none" stroke="var(--waxd)" stroke-width="2"/>
+        <circle cx="32" cy="32" r="13" fill="var(--waxd)" opacity=".35"/>
+        <path d="M24 26a11 11 0 0 1 12-6" fill="none" stroke="#ffffff55" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+    <p class="tap">Toca la carta para abrirla</p>
+  </div>
+
+  <article class="letter" id="letter" aria-live="polite">
+    <h1>Un acertijo para no hacerlo tan aburrido</h1>
+    <div class="poem">
+      <p>Estoy pensando en una fecha. Encuéntrala con estas pistas:</p>
+      <ol class="clues">
+        <li>Su año es el primero de este siglo cuyas cifras suman 11.</li>
+        <li>Su mes es el único del año cuyo nombre tiene solo cuatro letras.</li>
+        <li>Su día es el número de lados de un triángulo.</li>
+      </ol>
+      <p>Cuando tengas la fecha, solo su día es la llave de la rueda.</p>
+    </div>
+
+    <div class="sep" aria-hidden="true">❦</div>
+
+    <p class="cipher-lbl">La otra mitad de la carta</p>
+    <div class="wheel">
+      <svg id="svg" viewBox="0 0 400 400" role="img" aria-label="Rueda de cifrado César. Arrástrala o usa los botones para cambiar la clave."></svg>
+      <div class="ctl">
+        <button id="up" aria-label="Girar un paso más">+</button>
+        <div class="kv">clave<b id="kv">1</b></div>
+        <button id="dn" aria-label="Girar un paso menos">−</button>
+      </div>
+      <p class="hint">Busca cada letra secreta en el anillo de fuera y lee la que queda dentro.</p>
+    </div>
+    <div class="msg" id="msg">
+      <p>Krodd, vh txh bd qr vrprv qdgd, shur txhuld kdfhu xqd xowlpd frvd, srutxh od yhugdg dxq vlhqwr pxfkr b xqd pdqhud hq od fxdo vlhqwr txh ph ghvdkrjr hv sru phglr gh fduwdv, bd txh qr vh sxgr kdfhu od xowlpd vdolgd hq grqgh txhuld yhuwh b srghu ghvdkrjduph frqwdqgrwh wrgr or txh vhqwld gh pdqhud vlqfhud b fodud, srutxh vlhqwr txh hq od oodpdgd qr glmh ql od plwdg gh or txh vhqwld sru wl, dxqtxh wdpsrfr vh vl wh lpsruwdud. Shur sxhv, shugrq sru qr kdehu whqlgr fdehcd sdud kdeodu elhq b fodudphqwh, b sxhv frq hvwr txlhur ghmdu gh prohvwduwh bd, srutxh vlhqwr txh d hvwh sxqwr sxhgh vhu fdqvrq b dvl... B frpr wx glfhv, vror txhgdu frpr dpljrv, shur ghmdph txh hvwd vhd od xowlpd yhc txh wh prohvwh frq hvwd fduwd...</p>
+      <p>Wh or yrb d uhvxplu srutxh qr vh vl ohdv wrgr mdmdmd, r vl do phqrv ohhudv od fduwd, shur vl od ohhv: judfldv gh wrgr frudcrq sru wrgr or txh ph glmlvwh txh klflhud, txh fdpeldud b txh phmrudud. Judfldv d hvr, hq orv xowlprv gldv kh orjudgr or txh hq d&#241;rv qr kdeld srglgr. Sru ilq hvwrb hpshcdqgr d whqhu od fdehcd hq sdc, b vlhqwr txh ho gd&#241;r txh br plvpr ph klfh sru pl hjrlvpr klcr txh fdpeldud pl phqwdolgdg gh xqd pdqhud wdq udslgd txh dkrud ph vlhqwr phmru, vh ph txlwr ho plhgr b vlhqwr txh vrb fdsdc gh wrgr. Judfldv sru wrgr, b shugrq sru odv frvdv txh wh prohvwdurq r odv frvdv gh odv txh qr ph gl fxhqwd sru ho plhgr wdq uhsxjqdqwh txh wxyh. Ylyld wdqwr hq xqd exuexmd txh whqldv udcrq, kdeld frvdv txh qr whqldq qdgd txh yhu, b dkrud txh ph srqjr d shqvdu br wdpelhq txhgh frpr MDMDMDM, qr sxhgr fuhhu txh br kdbd khfkr hvr, shur vl qr kxelhud vlgr sru wl qr ph kdeuld gdgr fxhqwd. Judfldv gh wrgr frudcrq... Dxqtxh ph vlqfhuh do ilqdo, fxdqgr bd qr kdeld qdgd txh kdfhu, judfldv sru do phqrv kdehu dfhswdgr hvd oodpdgd, b shugrq sru kdehu whqlgr txh djxdqwduph wdqwr, bd txh br wdpelhq frphwl ho huuru gh hqwudu hq dojr frq dojxlhq whqlhqgr plhgr, b ph duuhslhqwr gh hvr, srutxh vl wh or kxelhud glfkr hq ho prphqwr wdo yhc hvwr qr kdeuld sdvdgr b dxq vhjxluld frq od judq shuvrqd txh huhv wx sdud pl. Vlq hpedujr, glvfxosdph sru kdehu vlgr dvl.</p>
+      <p>&#191;Uhfxhugdv txh xqd yhc wh glmh txh wxyh xq vxh&#241;r? Sxhv mdmdmd, dkrud txh bd qr whqjr plhgr wh or fxhqwr. Glvfxosd vl hv wdugh, shur whpld txh vh klflhud uhdolgdg... Ho vxh&#241;r hud txh hvwded deudcdqgrwh, frq pl fdehcd hq wx shfkr, oorudqgr, b wh shgld txh ph shugrqdudv sru frpr hvwded dfwxdqgr, srutxh qr wh txhuld shughu, b txh sulphur hvwded hasorudqgr plv huuruhv b sru hvr wdugded wdqwr hq fdpeldu, srutxh ph idowded gduph fxhqwd sru pl plvpr gh or txh kdeld khfkr. Shur plhqwudv pdv ph ghpruded hq qrpeuduor h lu fdpeldqgr or txh kdeld khfkr, hvh vxh&#241;r vh uhshwld pdv, b fdgd yhc wh ledv dohmdqgr, ledv vrowdqgr wxv eudcrv gh pl fdehcd, ghmdedv gh dfdulflduph b vror wh ledv bhqgr d rwur odgr vlq ghflu qdgd... Wh or fxhqwr qr srutxh txlhud exvfdu dojr hvshflilfr, fdqvrqd, txh bd vh or txh shqvdudv. Qr txlhur txh dsodxgdv, qr exvfr qdgd pdv txh ghvdkrjduph frqwdqgr frvdv txh qr wh frqwh sru plhgr d exuodv r d frpr dfwxduldv vl wh or kxelhud frqwdgr dqwhv.</p>
+      <p>Shur sxhv vxsrqjr txh do ilqdo sdvr b qr kdb qdgd txh kdfhu, b dxqtxh whqjr pdv frvdv txh frqwduwh qr vh vl txlhuhv txh wh odv gljd, dvl txh phmru vror srqjr hvwd, txh hv xqd gh odv frvdv txh vlhpsuh kdeld txhulgr ghfluwh. Fuhr txh hvwrb kdflhqgr od fduwd pxb odujd, dvl txh wh gluh udslgr xqdv frvdv b bd, &#191;vl?</p>
+      <p>Dojr txh ph dwudh gh wl hv wx irupd gh vhu, wdq wlhuqd, wdq erqlwd b xqlfd, b vlqfhudphqwh kdb pdv frvdv txh srguld ghflu txh ph jxvwdq, shur hv txh uhdophqwh hvd hv xqd gh odv txh pdv vlhqwr txh ph jxvwdq gh wl, srutxh ghvgh od sulphud yhc txh wh glmh txh ph jxvwdedv ghpdvldgr, b qr vh sru txh, hv srutxh vlqfhudphqwh wh dph gh xqd pdqhud wdq vlqfhud txh ql br vdeld frpr hasuhvduor. Vh ph dfhohud ho frudcrq vlhpsuh txh hvwdv fhufd, b vlhpsuh txh kdjr frvdv sdud wl shqvdqgr hq wx uhdfflrq b hq od iholflgdg txh ph gd yhuwh, b kdvwd hvfulelhqgr hvwr, or txh vlhqwr hq pl frudcrq hv pxb erqlwr. Judfldv hq vhulr; dxqtxh qr hvwxylprv wdqwr wlhpsr, hvwh udwr txh hvwxylprv ixh pxb hvshfldo sdud pl, b vl ph glhudq od rsruwxqlgdg gh uhshwlu odv frvdv frqwljr or kduld gh od phmru pdqhud srvleoh. B dxqtxh dfwxdophqwh qr vh txh vlhqwdv uhdophqwh sru pl, br vhjxluh dpdqgrwh b jxdugdqgr xq oxjdu pxb hvshfldo hq pl frudcrq sdud wl, b fxdqgr txlhudv yroyhu d kdeodu gh or txh vhd frqpljr, glph, br uhvsrqghuh... Sru pl sduwh vror txlhur dsrbduwh hq fxdotxlhu frvd txh qhfhvlwhv, vhd fxdo vhd; hvwduh vlhpsuh sdud wl dvl qr hvwh frqwljr... Dvl txh vlhpsuh txh ph qhfhvlwhv, hvfulehph, oodpdph r glph, txh br hvwduh sdud wl. B sxhv glvfxosdph vl wxylvwh txh ohhu hvwh &quot;shtxh&#241;r uhvxphq&quot; gh dojxqdv frvdv txh vlhqwr mdmd, hv txh vlqfhudphqwh qr kh srglgr gruplu, srutxh hvwd hv xqd gh odv frvdv txh vlhpsuh wh kh txhulgr frqwdu, b dxqtxh bd hv pxb wdugh, txlhur ghfluwh vlqfhudphqwh txh wh txlhur frq wrgr pl frudcrq, b vl ph qhfhvlwdv vlhpsuh hvwduh sdud wl, dvl vhd vror frpr dpljrv...</p>
+    </div>
+
+    <p class="sign on">La última y te dejo de molestar</p>
+    <div class="corner right"><button class="turn" id="toPlain">Por si no quieres descifrarlo →</button></div>
+  </article>
+
+  <article class="letter" id="plain">
+    <h1>La otra mitad, sin cifrar</h1>
+    <div class="plain-text" id="plainText">
+      <p>Holaa, s&#233; que ya no somos nada, pero quer&#237;a hacer una &#250;ltima cosa, porque la verdad a&#250;n siento mucho y una manera en la cual siento que me desahogo es por medio de cartas, ya que no se pudo hacer la &#250;ltima salida en donde quer&#237;a verte y poder desahogarme cont&#225;ndote todo lo que sent&#237;a de manera sincera y clara, porque siento que en la llamada no dije ni la mitad de lo que sent&#237;a por ti, aunque tampoco s&#233; si te importar&#225;. Pero pues, perd&#243;n por no haber tenido cabeza para hablar bien y claramente, y pues con esto quiero dejar de molestarte ya, porque siento que a este punto puede ser cans&#243;n y as&#237;... Y como t&#250; dices, solo quedar como amigos, pero d&#233;jame que esta sea la &#250;ltima vez que te moleste con esta carta...</p>
+      <p>Te lo voy a resumir porque no s&#233; si leas todo jajaja, o si al menos leer&#225;s la carta, pero si la lees: gracias de todo coraz&#243;n por todo lo que me dijiste que hiciera, que cambiara y que mejorara. Gracias a eso, en los &#250;ltimos d&#237;as he logrado lo que en a&#241;os no hab&#237;a podido. Por fin estoy empezando a tener la cabeza en paz, y siento que el da&#241;o que yo mismo me hice por mi ego&#237;smo hizo que cambiara mi mentalidad de una manera tan r&#225;pida que ahora me siento mejor, se me quit&#243; el miedo y siento que soy capaz de todo. Gracias por todo, y perd&#243;n por las cosas que te molestaron o las cosas de las que no me di cuenta por el miedo tan repugnante que tuve. Viv&#237;a tanto en una burbuja que ten&#237;as raz&#243;n, hab&#237;a cosas que no ten&#237;an nada que ver, y ahora que me pongo a pensar yo tambi&#233;n qued&#233; como JAJAJAJ, no puedo creer que yo haya hecho eso, pero si no hubiera sido por ti no me habr&#237;a dado cuenta. Gracias de todo coraz&#243;n... Aunque me sincer&#233; al final, cuando ya no hab&#237;a nada que hacer, gracias por al menos haber aceptado esa llamada, y perd&#243;n por haber tenido que aguantarme tanto, ya que yo tambi&#233;n comet&#237; el error de entrar en algo con alguien teniendo miedo, y me arrepiento de eso, porque si te lo hubiera dicho en el momento tal vez esto no habr&#237;a pasado y a&#250;n seguir&#237;a con la gran persona que eres t&#250; para m&#237;. Sin embargo, disc&#250;lpame por haber sido as&#237;.</p>
+      <p>&#191;Recuerdas que una vez te dije que tuve un sue&#241;o? Pues jajaja, ahora que ya no tengo miedo te lo cuento. Disculpa si es tarde, pero tem&#237;a que se hiciera realidad... El sue&#241;o era que estaba abraz&#225;ndote, con mi cabeza en tu pecho, llorando, y te ped&#237;a que me perdonaras por c&#243;mo estaba actuando, porque no te quer&#237;a perder, y que primero estaba explorando mis errores y por eso tardaba tanto en cambiar, porque me faltaba darme cuenta por m&#237; mismo de lo que hab&#237;a hecho. Pero mientras m&#225;s me demoraba en nombrarlo e ir cambiando lo que hab&#237;a hecho, ese sue&#241;o se repet&#237;a m&#225;s, y cada vez te ibas alejando, ibas soltando tus brazos de mi cabeza, dejabas de acariciarme y solo te ibas yendo a otro lado sin decir nada... Te lo cuento no porque quiera buscar algo espec&#237;fico, cansona, que ya s&#233; lo que pensar&#225;s. No quiero que aplaudas, no busco nada m&#225;s que desahogarme contando cosas que no te cont&#233; por miedo a burlas o a c&#243;mo actuar&#237;as si te lo hubiera contado antes.</p>
+      <p>Pero pues supongo que al final pas&#243; y no hay nada que hacer, y aunque tengo m&#225;s cosas que contarte no s&#233; si quieres que te las diga, as&#237; que mejor solo pongo esta, que es una de las cosas que siempre hab&#237;a querido decirte. Creo que estoy haciendo la carta muy larga, as&#237; que te dir&#233; r&#225;pido unas cosas y ya, &#191;s&#237;?</p>
+      <p>Algo que me atrae de ti es tu forma de ser, tan tierna, tan bonita y &#250;nica, y sinceramente hay m&#225;s cosas que podr&#237;a decir que me gustan, pero es que realmente esa es una de las que m&#225;s siento que me gustan de ti, porque desde la primera vez que te dije que me gustabas demasiado, y no s&#233; por qu&#233;, es porque sinceramente te am&#233; de una manera tan sincera que ni yo sab&#237;a c&#243;mo expresarlo. Se me acelera el coraz&#243;n siempre que est&#225;s cerca, y siempre que hago cosas para ti pensando en tu reacci&#243;n y en la felicidad que me da verte, y hasta escribiendo esto, lo que siento en mi coraz&#243;n es muy bonito. Gracias en serio; aunque no estuvimos tanto tiempo, este rato que estuvimos fue muy especial para m&#237;, y si me dieran la oportunidad de repetir las cosas contigo lo har&#237;a de la mejor manera posible. Y aunque actualmente no s&#233; qu&#233; sientas realmente por m&#237;, yo seguir&#233; am&#225;ndote y guardando un lugar muy especial en mi coraz&#243;n para ti, y cuando quieras volver a hablar de lo que sea conmigo, dime, yo responder&#233;... Por mi parte solo quiero apoyarte en cualquier cosa que necesites, sea cual sea; estar&#233; siempre para ti as&#237; no est&#233; contigo... As&#237; que siempre que me necesites, escr&#237;beme, ll&#225;mame o dime, que yo estar&#233; para ti. Y pues disc&#250;lpame si tuviste que leer este &quot;peque&#241;o resumen&quot; de algunas cosas que siento jaja, es que sinceramente no he podido dormir, porque esta es una de las cosas que siempre te he querido contar, y aunque ya es muy tarde, quiero decirte sinceramente que te quiero con todo mi coraz&#243;n, y si me necesitas siempre estar&#233; para ti, as&#237; sea solo como amigos...</p>
+    </div>
+    <p class="sign on">La última y te dejo de molestar</p>
+    <div class="corner left"><button class="turn" id="toCipher">← Volver a la carta</button></div>
+  </article>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
